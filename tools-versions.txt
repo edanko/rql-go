@@ -13,9 +13,9 @@
 # The prebuilt binaries on PATH may be older than the toolchain (they then fail with
 # "package requires newer Go version"), which is why we build them from source here.
 
-golangci-lint  v2.15.0
-gosec          v2.30.0
-govulncheck    v1.10.0
-benchstat      v0.0.0-20261117185222-4febdb082b2c
+golangci-lint  v2.16.0
+gosec          v2.31.0
+govulncheck    v1.11.0
+benchstat      v0.0.0-20261209194708-331cfee220ce
 # Dev-only: validates .github/workflows/*.yml locally and in review (`actionlint`).
 actionlint     v1.7.12
